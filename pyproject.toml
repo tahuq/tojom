@@ -1,0 +1,4 @@
+[project]
+name = "tojom"
+version = "0.1.0"
+description = "Rtl detect checks for locale identifiers (python, single file, no dependencies)"
